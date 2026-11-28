@@ -1,0 +1,101 @@
+/* (e) Background color, font family, text color, and alignment */
+body {
+  background-color: #eef2f6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+  margin: 0;
+  padding: 25px 15px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #0f172a;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.intro {
+  text-align: center;
+  color: #475569;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.profile-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Padding and border on the image */
+img {
+  padding: 6px;
+  border: 3px solid #2563eb;
+  border-radius: 50%;
+  background-color: #f8fafc;
+  object-fit: cover;
+}
+
+a {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  color: #1e40af;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 5px;
+  margin-top: 22px;
+}
+
+ul, ol {
+  text-align: left;
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* Table borders and styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+caption {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+th, td {
+  border: 1px solid #64748b;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
